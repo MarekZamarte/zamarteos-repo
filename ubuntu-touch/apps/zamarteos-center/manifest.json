@@ -1,0 +1,15 @@
+{
+  "name": "zamarteos.center",
+  "title": "ZamarteOS",
+  "version": "0.1.0",
+  "description": "Centrum ZamarteOS dla Ubuntu Touch i Lomiri.",
+  "maintainer": "Marek Zamarte <marek@users.noreply.github.com>",
+  "architecture": "@CLICK_ARCH@",
+  "framework": "@CLICK_FRAMEWORK@",
+  "hooks": {
+    "zamarteos": {
+      "apparmor": "zamarteos.apparmor",
+      "desktop": "zamarteos-center.desktop"
+    }
+  }
+}
