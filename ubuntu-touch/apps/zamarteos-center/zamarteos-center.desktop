@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=ZamarteOS
+Comment=Centrum ZamarteOS
+Exec=qmlscene qml/Main.qml
+Icon=assets/zamarteos.svg
+Terminal=false
+Type=Application
+X-Lomiri-Touch=true
+X-Ubuntu-Touch=true
