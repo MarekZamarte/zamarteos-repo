@@ -24,3 +24,5 @@ This branch is the separate Ubuntu Touch/Lomiri variant for Fairphone 4.
 - Current target framework for the app build: `ubuntu-touch-24.04-1.x`.
 
 This repository does not yet contain a complete Ubuntu Touch system-image build tree. A Click package build is not represented as a bootable OS image.
+
+CI trigger marker: first isolated Click package build.
